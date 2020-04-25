@@ -1,0 +1,2 @@
+
+> ipython kernelspec install-self
